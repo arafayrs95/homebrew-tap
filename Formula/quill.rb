@@ -14,21 +14,21 @@ class Quill < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://downloads.quillterminal.app/releases/v1.0.0/quill-v1.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "0dc9342312fff99a81a250b2104a52955cb26a8f6074712f68b872a21cea3f9e"
+      url "https://downloads.quillterminal.app/releases/v1.0.1/quill-v1.0.1-aarch64-apple-darwin.tar.gz"
+      sha256 "40db9d4ae32223613a94ffc6d4fdfe1060a1974a0e6651ab16eb4dd87ed67a28"
     else
-      url "https://downloads.quillterminal.app/releases/v1.0.0/quill-v1.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "dac8cac0c7e7de07c3ceb3953bb97d061529269c30800d53dd111272265a469c"
+      url "https://downloads.quillterminal.app/releases/v1.0.1/quill-v1.0.1-x86_64-apple-darwin.tar.gz"
+      sha256 "2979dc7449770a56b57a86b68eda8525b7725d23dde0fdfb0649532f53af85bf"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://downloads.quillterminal.app/releases/v1.0.0/quill-v1.0.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c682e10fa9c84224107fd0770bc70505f6d0e8110eaeeda95de9e60c037e7445"
+      url "https://downloads.quillterminal.app/releases/v1.0.1/quill-v1.0.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "dba7234c9bffc9420eb60f2141c9ea3be85eafa75388159ff0cf7bae967bea97"
     else
-      url "https://downloads.quillterminal.app/releases/v1.0.0/quill-v1.0.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8864e90f29c01c7dcace509d33498556f2abb3e1cb92dbe878c4fade9d6023c2"
+      url "https://downloads.quillterminal.app/releases/v1.0.1/quill-v1.0.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b405a03a3123d8b416c088741099f60e2ac79af3ec741500ff014a4b6869a516"
     end
   end
 
